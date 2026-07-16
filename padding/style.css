@@ -1,0 +1,40 @@
+@charset "utf-8";
+/* 一括指定  */
+div {
+    width: 150px;
+    height: 100px;
+    background:#36b057;
+    /* 値が一つ */
+    /* padding: 20px */
+    /* 値が二つ */
+    /* padding: 20px 40px; */
+    /* 値が三つ */
+    /* padding: 10px 20px 30px; */
+    /* 値が四つ */
+    padding: 10px 20px 30px 40px;
+}
+
+p{
+    background: #fffc67;
+    width: 150px;
+    height: 100px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 30ox;
+    padding-left: 40px;
+}
+
+/* ＜演習：余白のあるボタン＞ */
+button {
+    padding: 10px 20px;
+}
+
+/* 演習：画像付きボタン */
+.contact {
+	width: 200px;
+	text-align: center;
+	/* background: #377dc9; */
+	color: #fff;
+	padding: 20px 20px 20px 50px;
+	background: #377dc9 url("arrow.png") left 10px center / contain no-repeat;
+}

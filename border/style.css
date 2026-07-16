@@ -1,0 +1,57 @@
+@charset "utf=8";
+
+li {
+  /* 境界線 */
+  border: 1px solid #000;
+  /* スタイル調整（確認用） */
+  width: 100px;
+  margin-top: 10px;
+}
+
+/* 共通スタイル */
+div {
+  width: 200px;
+  height: 100px;
+  padding: 10px;
+  margin: 20px;
+}
+
+/* 実線 */
+.solid {
+  border: 1px solid #000;
+}
+
+/* 破線 */
+.dashed {
+  border: 1px dashed #000;
+}
+
+/* 点線 */
+.dotted {
+  border: 1px dotted #000;
+}
+
+/* 二重線 */
+.double {
+  border: 1px double #000;
+}
+
+/* 彫り込んだような線 */
+.groove {
+  border: 1px groove #000;
+}
+
+/* 盛り上がったような線 */
+.ridge {
+  border: 1pxridge  #000;
+}
+
+/* 内側に押し込んだような線 */
+.inset {
+  border: 1pxinset  #000;
+}
+
+/* 外側へ浮き出たような線 */
+.outset {
+  border: 1px outset #000;
+}
